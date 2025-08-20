@@ -1,1 +1,5 @@
 Verde
+Azul
+Amarillo
+Rojo
+Morado
